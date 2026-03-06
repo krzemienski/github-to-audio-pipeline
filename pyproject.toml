@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "github-to-audio-pipeline"
+version = "0.1.0"
+description = "5-stage content pipeline with typed intermediates, circuit breakers, and stage isolation"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Nick Krzemienski"}]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+content-pipeline = "github_to_audio_pipeline.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
